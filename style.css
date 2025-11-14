@@ -1,0 +1,96 @@
+/* Genel stil */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    color: #333;
+}
+
+/* Sayfa container */
+.container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    width: 450px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Başlık */
+h1 {
+    margin-bottom: 20px;
+    color: #4a90e2;
+    font-size: 24px;
+}
+
+/* Buton */
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background: linear-gradient(45deg, #f6d365, #fda085);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+/* Kullanıcı listesi */
+#user-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Kullanıcı kartları */
+.user-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 20px;
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.2s, box-shadow 0.3s, background 0.5s;
+}
+
+.user-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Kullanıcı fotoğrafı */
+.user-item img {
+    border-radius: 50%;
+    margin-right: 15px;
+    width: 70px;
+    height: 70px;
+    border: 3px solid #fff;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Kullanıcı bilgileri */
+.user-info {
+    text-align: left;
+}
+
+.user-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.user-info p {
+    margin: 3px 0 0 0;
+    font-size: 14px;
+    color: #f0f0f0;
+}
